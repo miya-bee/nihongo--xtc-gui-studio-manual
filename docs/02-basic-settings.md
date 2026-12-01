@@ -22,7 +22,7 @@
 | **Murphy M3 Comic** | 600×1040 | 【v5.1.0から】マンガ用（M3 の縦横2.5倍）。Comic の機種と同じ扱いです |
 | **Metalio E-INK 4 Plus** | 684×1216 | 【v5.1.0から】Metalio E-INK 4 Plus（4.7インチ・297ppi）。X4 より画面が細かいので、プリセット「Metalio 標準」（[7章](07-presets.md#プリセットの枠)）から始めると文字が実機で X4 と同じくらいの大きさになります |
 | **Metalio E-INK 4 Plus Comic** | 1368×2432 | 【v5.1.0から】マンガ用（Metalio E-INK 4 Plus の縦横2倍）。Comic の機種と同じ扱いです |
-| **Custom** | 手動で指定 | ― |
+| **Custom** | 手動で指定 | 幅・高さとも【v5.2.0から】2500pxまで（v5.1.0 までは2000px） |
 
 名前に「Comic」が付く4つ（X4 Comic・X3 Comic・Murphy M3 Comic・Metalio E-INK 4 Plus Comic）は、SROS（X3/X4/X4 Pro 用のカスタムファームウェア）の Comic Reader で読むマンガ用です。
 画像ZIP・CBZ・PDF向けで、文字の本には向きません（→ [21章](21-sros.md#comic-reader-用の機種)）。
@@ -117,6 +117,10 @@ PDF・画像・画像アーカイブ、およびそれらを含むフォルダ�
 
 TXT/EPUB/Markdownは組方向から自動的に決まります。この指定は、進捗バーの進行方向が
 「ページ送り方向に合わせる」のときにも使われます。
+
+【v5.2.0から】この向きは、XTC／XTCHのヘッダーの「読み方向」にも書き込まれます（[XTCツール](14-xtc-tools.md)で確認できます）。
+PDF・画像・画像アーカイブはこの設定に、TXT/EPUB/Markdownは組方向（横書きは左→右、縦書きは右→左）に従います。
+v5.1.0 までは、設定によらず右→左と書き込んでいました。
 
 ## ページ表示
 
